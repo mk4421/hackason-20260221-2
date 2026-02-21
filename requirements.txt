@@ -1,0 +1,6 @@
+google-genai
+opencv-python
+pyaudio
+numpy
+python-dotenv
+websockets
